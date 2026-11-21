@@ -37,9 +37,12 @@ Areas `communication` and `access`. Depends on [`G-003`](G-003-access-and-roles.
 are recognised) and [`G-004`](G-004-legal-framework-and-gdpr.md).
 
 **Not decided here, and the first questions for the owners:**
-- **Who owns the platform?** The notes say the co-owners. [`odrzavanje-description.md`](../odrzavanje-description.md) says
-  it is run by Buyerfy and Krunoslav Hrnjak. What "owned by the co-owners" means in law (an association, a cooperative,
-  or only a promise), and who owns the data, must be settled before launch.
+- **Who owns the platform?** *Decided, 21 November 2026:* the new company **odrzavanje.hr** owns it
+  (*„odrzavanje.hr će biti nova firma i ona posjeduje platformu"*). **Still open:** the notes of the same day spoke of an
+  application "owned by the co-owners" and used that as the reason co-owners would trust it and spread it. With a company
+  as owner, what do the co-owners of a building get in its place: a say in how it is run, a promise about their data and
+  about the free level, a share? Who owns the data of a building, and what happens to it if the company is sold or
+  closed? Settle this before launch, because it is what the pitch to neighbours rests on.
 - **What is free, and what is paid later,** and who pays for the building's phone number and the voice minutes.
 - **How a first co-owner starts a building** when the representative and manager are not on board, and what a manager who
   objects can do.

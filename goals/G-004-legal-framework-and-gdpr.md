@@ -39,8 +39,10 @@ The `legal-gdpr` area of [`README.md`](../README.md#areas). It sets the limits f
 
 **Nothing below is legal advice or a decision.** These are the questions the owners put to a lawyer, and to the data
 protection officer if one is needed, **before** a real building is loaded:
-1. **Who is the controller and who is the processor?** The co-owners as a body, the manager, the representative, Buyerfy
-   and Krunoslav Hrnjak each could be either; the contracts follow from the answer.
+1. **Who is the controller and who is the processor?** The platform is owned by the new company odrzavanje.hr (decided
+   21 November 2026, not founded yet), so it is the company that answers to the data protection authority. Is it the
+   controller of a building's data, or the processor for the co-owners as a body, the manager or the representative? The
+   contracts follow from the answer, and so does who may be the company's own staff in the data.
 2. **On what basis is each kind of data processed?** Co-owners' data for managing the building, a person's standing,
    messages in a WhatsApp group, a voice recording, and data of a person who has left.
 3. **What may a co-owner see of another co-owner?** Arrears of a named person are the sharpest case (see G-003).
