@@ -45,6 +45,61 @@ a simple accounting that a co-owner's representative can follow, and that each p
 - On top of it, a **simple accounting**: the representative follows the building's finances, and each person sees
   their own standing towards the building.
 
+## Market and strategy
+
+*From the owners' discussion notes of 21 November 2026. Figures and legal statements are the owners' notes, **not
+checked**, and are to be confirmed (the law with a lawyer, see [`G-004`](goals/G-004-legal-framework-and-gdpr.md)).*
+
+**Why it matters.** Adoption of the existing solutions is low (about 20%), the interests of the parties in a building
+conflict (manager, representative, co-owners), and the competition is dated, in the owners' view: Lingrad slow and too
+complex, Asista team poorly implemented, BND on a flat rate. A new law creates pressure to digitise, while the resistance of
+managers and representatives blocks adoption. The approach below (free for co-owners, spreading from neighbour to
+neighbour, income from maintenance) goes around that resistance, because it does not depend on a manager or a
+representative choosing to buy.
+
+- **The obstacle is incentive, not technology.** Existing software for buildings (the notes name Asista team, Lingrad and
+  BND) stalls on a conflict of interest: managers and representatives often do not want transparency, because it is not
+  in their interest. Selling to them directly is expected to fail.
+- **Use is low.** About 20% of co-owners use such an application, by the notes' accounts. Older people do not use
+  applications, and some co-owners have no e-mail address.
+- **A different approach.** The application belongs to the **co-owners**, its basic level is **free**, and it is about
+  communication and transparency. Co-owners organise themselves, and the pressure of neighbour-to-neighbour spread brings
+  the representative and the manager along.
+- **Voice and a building's own phone number** reach the people the application does not
+  ([`G-006`](goals/G-006-voice-ai.md)). The notes propose a SIM card per building (about 3 EUR a month) with a WhatsApp or
+  Viber account, joined by scanning a QR code.
+- **Income comes from organising maintenance**, not from selling the software: connecting co-owners with tradespeople,
+  grouping jobs by neighbourhood, a share from the tradesperson. Paid modules come later
+  ([`G-008`](goals/G-008-maintenance-marketplace.md)).
+- **Prices seen on the market** (notes): BND about 250 EUR a month flat; in France about 1 to 2 EUR per flat; Lingrad
+  about 30,000 buildings and slow to change.
+- **The market is changing.** A new law brings duties (a register of co-owners, a register of managers, agreements
+  between owners), which creates pressure and also resistance. Many managers are near retirement.
+
+### Product features discussed
+
+| Feature | Where it sits |
+|---|---|
+| Collections and debtor tracking: turnover per account, who owes, reminders; shows exactly what was paid | [`G-010`](goals/G-010-collections-and-debtors.md) |
+| Voting and electronic signature for decisions | [`G-009`](goals/G-009-voting-and-signatures.md) |
+| AI voice assistant: a co-owner phones, speaks Croatian, reports a fault or asks about a debt; the AI writes and sends a letter in their name to the representative | [`G-006`](goals/G-006-voice-ai.md) |
+| A building's own SIM with WhatsApp and Viber, joined by QR code; one-to-one and group | [`G-001`](goals/G-001-building-knowledge-base-and-ai-chat.md), [`G-007`](goals/G-007-co-owner-adoption.md) |
+| A context-aware AI chat about the whole building, including Croatian law and court decisions | [`G-001`](goals/G-001-building-knowledge-base-and-ai-chat.md) |
+| Import of a building by AI from the cadastre's PDFs, drafting the register for the representative | [`G-005`](goals/G-005-document-intake.md) |
+| Fault reporting that connects at once to available tradespeople | [`G-008`](goals/G-008-maintenance-marketplace.md) |
+| Marketplace of tradespeople, jobs grouped by neighbourhood | [`G-008`](goals/G-008-maintenance-marketplace.md) |
+| Chat between co-owners (lost keys, a cat to give away): the software listens to what people already do in WhatsApp groups and does not impose task management | [`G-007`](goals/G-007-co-owner-adoption.md) |
+| Notice board, physical and digital: e-ink screens in lifts updated over Wi-Fi, or a TV above the lift showing a web page; income from selling the device | *an idea, not a goal yet* |
+
+### Where the notes and this repository disagree
+
+These are the owners' to settle, and none is changed silently:
+- This description says the platform is **run by Buyerfy with Krunoslav Hrnjak**. The notes say it is **owned by the
+  co-owners**. See [`G-007`](goals/G-007-co-owner-adoption.md).
+- [`G-003`](goals/G-003-access-and-roles.md) lets the manager and the representative see what reaches them. The notes say
+  they may resist transparency. Who gives access is then a real question.
+- The notes list the three signature options in two different ways (see [`G-009`](goals/G-009-voting-and-signatures.md)).
+
 ## What this repository does not hold
 
 No building's documents, no names, OIB, phone numbers, e-mail addresses, bank accounts or balances. They live in the
