@@ -22,8 +22,8 @@ each of them owes, their messages in group chats, and, later, their voice.
   record of processing.
 - The number of open requests from a person (access, export, erasure) older than the legal term, which must stay at
   zero.
-- The number of places where personal data sits that it does not belong: this repository, logs, chat answers where they do not belong, which must stay
-  at zero.
+- The number of places where personal data sits that it does not belong (this repository, logs, chat answers), which
+  must stay at zero.
 - Whether a data protection impact assessment exists before the first real building goes live.
 
 Read from the record of processing and the platform's reports, once they exist.
