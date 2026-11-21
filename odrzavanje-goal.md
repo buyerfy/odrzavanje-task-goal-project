@@ -6,3 +6,5 @@ that achieves it is a project ([`odrzavanje-project.md`](odrzavanje-project.md))
 
 | ID | Goal | How it is measured | Deadline | Status | Projects |
 |---|---|---|---|---|---|
+| [G-001](goals/G-001-building-knowledge-base-and-ai-chat.md) | Every co-owner gets answers about their building from its own documents, through the chat they already use | Share of documents in the knowledge base; share of chat answers that cite a document; answers that exposed what a role may not see (must be zero); channels live per building | none | Proposed | |
+| [G-002](goals/G-002-building-finances-and-simple-accounting.md) | Every co-owner can see what their building spends on upkeep, and what they themselves owe or are owed | Share of works recorded from offer to invoice with line items; share of invoices whose lines add up to the total; co-owners who can read their own standing; figures that do not trace to a recorded invoice or payment (must be zero) | none | Proposed | |
