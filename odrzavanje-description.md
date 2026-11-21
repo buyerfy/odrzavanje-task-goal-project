@@ -89,7 +89,7 @@ representative choosing to buy.
 | Fault reporting that connects at once to available tradespeople | [`G-008`](goals/G-008-maintenance-marketplace.md) |
 | Marketplace of tradespeople, jobs grouped by neighbourhood | [`G-008`](goals/G-008-maintenance-marketplace.md) |
 | Chat between co-owners (lost keys, a cat to give away): the software listens to what people already do in WhatsApp groups and does not impose task management | [`G-007`](goals/G-007-co-owner-adoption.md) |
-| Notice board, physical and digital: e-ink screens in lifts updated over Wi-Fi, or a TV above the lift showing a web page; income from selling the device | *an idea, not a goal yet* |
+| Notice board, physical and digital: e-ink screens in lifts updated over Wi-Fi, or a TV above the lift showing a web page; income from selling the device | [`G-011`](goals/G-011-notice-board.md) |
 
 ### Where the notes and this repository disagree
 

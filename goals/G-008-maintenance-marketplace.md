@@ -41,7 +41,7 @@ higher (it should not be able to), and what the co-owners see ([`G-004`](G-004-l
 - How tradespeople are found, checked and rated, and who answers for the work (the tradesperson, the platform, nobody).
 - Who orders and who pays: the representative, the building's reserve fund, or each co-owner. Competition and consumer
   rules for a platform that groups buyers.
-- The notice board with e-ink screens in lifts (a device sold with a margin) is an idea in the description and is **not**
+- The notice board with e-ink screens in lifts (a device sold with a margin) is [`G-011`](G-011-notice-board.md) and is **not**
   part of this goal.
 
 No tradesperson, building or price of a real job is written in this repository.
