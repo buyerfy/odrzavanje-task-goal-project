@@ -1,8 +1,9 @@
 # Održavanje: what it is
 
-**Održavanje** is a platform for the maintenance of residential buildings in Croatia. It is run by Buyerfy together
-with Krunoslav Hrnjak. It gives the **co-owners** (suvlasnici) of a building one place for what concerns the building,
-and an **AI chat** that answers them from the building's own documents.
+**Održavanje** is a platform for the maintenance of residential buildings in Croatia. It is being built by Buyerfy
+together with Krunoslav Hrnjak, and **it will be owned by a new company, odrzavanje.hr**, which is yet to be founded (see
+*Who owns it*). It gives the **co-owners** (suvlasnici) of a building one place for what concerns the building, and an
+**AI chat** that answers them from the building's own documents.
 
 It is written down from the owners' first brief of 19 November 2026 and is a **draft**: the owners correct it here,
 and the goals that follow from it go into [`odrzavanje-goal.md`](odrzavanje-goal.md).
@@ -11,6 +12,17 @@ and the goals that follow from it go into [`odrzavanje-goal.md`](odrzavanje-goal
 > dolaze upravitelju zgrade, sve podatke koje dolaze predstavniku suvlasnika i vijećnicima"* and *„svaki AI chat
 > [da] mogao posluživati WhatsApp grupe i komunicirati sa raznim pojedincima iz zgrade kroz WhatsApp, kroz e-mail,
 > kroz Viber i kasnije kroz Voice AI sustav"*.
+
+## Who owns it
+
+> The owner, 21 November 2026: *„odrzavanje.hr će biti nova firma i ona posjeduje platformu"*
+
+The platform is owned by a **new company, odrzavanje.hr**, not by Buyerfy, not by Krunoslav Hrnjak personally and not by
+the co-owners of a building. The company is not founded yet. **Not decided yet:** who its founders and shareholders are
+and in what shares, whether the co-owners of a building get any right in it (the notes of 21 November 2026 spoke of an
+application "owned by the co-owners"), and who owns the data of a building. See
+[`G-007`](goals/G-007-co-owner-adoption.md) and [`G-004`](goals/G-004-legal-framework-and-gdpr.md). The decision itself
+goes into `docs/decisions/` of the first work repository, once there is one.
 
 ## Who takes part
 
@@ -94,8 +106,10 @@ representative choosing to buy.
 ### Where the notes and this repository disagree
 
 These are the owners' to settle, and none is changed silently:
-- This description says the platform is **run by Buyerfy with Krunoslav Hrnjak**. The notes say it is **owned by the
-  co-owners**. See [`G-007`](goals/G-007-co-owner-adoption.md).
+- ~~This description says the platform is run by Buyerfy with Krunoslav Hrnjak, and the notes say it is owned by the
+  co-owners.~~ **Settled on 21 November 2026:** the platform is owned by the new company odrzavanje.hr (see *Who owns
+  it*). What is left is what rights, if any, the co-owners of a building have in it
+  ([`G-007`](goals/G-007-co-owner-adoption.md)).
 - [`G-003`](goals/G-003-access-and-roles.md) lets the manager and the representative see what reaches them. The notes say
   they may resist transparency. Who gives access is then a real question.
 - The notes list the three signature options in two different ways (see [`G-009`](goals/G-009-voting-and-signatures.md)).
