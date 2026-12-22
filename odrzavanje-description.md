@@ -113,6 +113,7 @@ These are the owners' to settle, and none is changed silently:
 - [`G-003`](goals/G-003-access-and-roles.md) lets the manager and the representative see what reaches them. The notes say
   they may resist transparency. Who gives access is then a real question.
 - The notes list the three signature options in two different ways (see [`G-009`](goals/G-009-voting-and-signatures.md)).
+- The specification v1.1 (18 December 2026) asks for a financial core that is generic, serving buildings and clubs, while this description speaks of buildings only. Trip organisation is out of scope. The owners confirm the wider scope ([`P-001`](projects/P-001-generic-financial-core.md), task T-005).
 
 ## What this repository does not hold
 

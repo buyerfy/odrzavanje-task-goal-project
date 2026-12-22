@@ -3,7 +3,7 @@
 - **Status:** Proposed
 - **Owner:** the owners (Buyerfy and Krunoslav Hrnjak)
 - **Deadline:** none
-- **Updated:** 2026-11-21
+- **Updated:** 2026-12-22
 
 ## Outcome
 The building's **collection** works: the representative sees the **turnover per account**, the **structure of debtors**,
@@ -24,7 +24,7 @@ not show what exactly was paid, which forces representatives into manual work an
 Read from the platform's reports, once they exist.
 
 ## Projects
-*None yet.*
+- P-002 · Payments, payment reference (PNB) and debt collection
 
 ## Notes
 Area `accounting`. This is the part of the financial half ([`G-002`](G-002-building-finances-and-simple-accounting.md))
@@ -40,3 +40,5 @@ that decides whether a building can run, so it has its own goal. Who sees whose 
 - Who may see a named person's arrears.
 
 No person, account, payment or amount is written in this repository.
+
+**Who sees a named person's arrears, 18 December 2026:** the representative and the manager see all debts, the obligor their own (specification v1.1; [`P-003`](../projects/P-003-debt-visibility-by-role.md)). Council members and other co-owners are still open. The decision record will be linked here.

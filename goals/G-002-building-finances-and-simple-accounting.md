@@ -3,7 +3,7 @@
 - **Status:** Proposed
 - **Owner:** the owners (Buyerfy and Krunoslav Hrnjak)
 - **Deadline:** none
-- **Updated:** 2026-11-21
+- **Updated:** 2026-12-22
 
 ## Outcome
 Everything about the upkeep of a building is recorded in one **financial record**, from the **offer** to the **work
@@ -32,7 +32,7 @@ zgradu."*
 Read from the platform's reports, once they exist.
 
 ## Projects
-*None yet.*
+- P-001 · Generic financial core in its own database schema
 
 ## Notes
 Half 2 of the platform: [`odrzavanje-description.md`](../odrzavanje-description.md), *Financial data and accounting*.
