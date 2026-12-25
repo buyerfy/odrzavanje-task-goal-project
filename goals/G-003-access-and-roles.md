@@ -3,7 +3,7 @@
 - **Status:** Proposed
 - **Owner:** the owners (Buyerfy and Krunoslav Hrnjak)
 - **Deadline:** none
-- **Updated:** 2026-11-21
+- **Updated:** 2026-12-22
 
 ## Outcome
 The platform knows **who a person is** and **what role they hold in which building**, and shows them only what that role
@@ -31,7 +31,7 @@ točno znati svoje stanje obzirom na zgradu"*.
 Read from the platform's reports, once they exist.
 
 ## Projects
-*None yet.*
+- P-003 · Who sees whose debts, by role
 
 ## Notes
 The `access` area of [`README.md`](../README.md#areas). Both other goals depend on this one: the AI chat
@@ -48,3 +48,5 @@ The `access` area of [`README.md`](../README.md#areas). Both other goals depend 
 
 Personal data is handled under the GDPR (`legal-gdpr` area). No person, role holder or building is named in this
 repository.
+
+**Debt visibility, 18 December 2026:** the owners decided that the representative and the manager see all debts (specification v1.1; [`P-003`](../projects/P-003-debt-visibility-by-role.md)). What the council and the other co-owners may see of other people's debts is still open. The decision record will be linked here from `docs/decisions/` of the work repository.

@@ -3,7 +3,7 @@
 - **Status:** Proposed
 - **Owner:** the owners (Buyerfy and Krunoslav Hrnjak)
 - **Deadline:** none
-- **Updated:** 2026-11-21
+- **Updated:** 2026-12-22
 
 ## Outcome
 A decision of a building that the law requires co-owners to approve (the notes: above a certain amount, for example
@@ -27,7 +27,7 @@ the qualified signature, once A as paper, B as identity confirmation and C as qu
 Read from the platform's reports, once they exist.
 
 ## Projects
-*None yet.*
+- P-004 · Configurable approval thresholds for expenses
 
 ## Notes
 Areas `access` and `legal-gdpr`. Rests on [`G-003`](G-003-access-and-roles.md) (the person is who they say they are) and
