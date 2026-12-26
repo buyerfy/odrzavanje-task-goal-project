@@ -27,7 +27,7 @@ Areas: see the README (`## Areas`). `owner` is a step only an owner takes: a dec
 | [T-016](tasks/T-016-monthly-charge-calculation.md) | Monthly charge calculation | P-001 | finance | none yet | Proposed |
 | [T-017](tasks/T-017-payment-slip-issuing-snapshot.md) | Payment slip as an immutable snapshot | P-001 | platform | none yet | Proposed |
 | [T-018](tasks/T-018-automatic-matching-and-allocation.md) | Automatic matching and allocation of payments | P-002 | accounting | none yet | Proposed |
-| [T-019](tasks/T-019-record-whatsapp-mvp-communication-spec.md) | Record the agreed WhatsApp MVP communication specification | P-005 | communication | https://github.com/buyerfy/odrzavanje-task-goal-project/pull/12 | Active |
+| [T-019](tasks/T-019-record-whatsapp-mvp-communication-spec.md) | Record the agreed WhatsApp MVP communication specification | P-005 | communication | https://github.com/buyerfy/odrzavanje-task-goal-project/pull/12 | Done |
 | [T-020](tasks/T-020-hub-and-spoke-whatsapp-channel.md) | 1-on-1 hub-and-spoke WhatsApp channel | P-005 | communication | none yet | Proposed |
 | [T-021](tasks/T-021-three-fixed-message-layers.md) | Three fixed message layers | P-005 | communication | none yet | Proposed |
 | [T-022](tasks/T-022-quiet-hours-feedback-and-priority.md) | Quiet hours, relevance feedback and representative priority | P-005 | communication | none yet | Proposed |
