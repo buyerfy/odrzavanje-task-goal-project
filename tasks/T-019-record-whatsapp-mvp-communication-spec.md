@@ -1,6 +1,6 @@
 # T-019 · Record the agreed WhatsApp MVP communication specification
 
-- **Status:** Active
+- **Status:** Done
 - **Project:** P-005 · WhatsApp MVP communication, noise-free 3-layer model
 - **Area:** communication
 - **Link:** https://github.com/buyerfy/odrzavanje-task-goal-project/pull/12
