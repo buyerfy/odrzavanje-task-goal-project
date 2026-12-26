@@ -10,3 +10,4 @@ Bodies of work that achieve a goal ([`odrzavanje-goal.md`](odrzavanje-goal.md)).
 | [P-002](projects/P-002-payments-pnb-and-collection.md) | Payments, payment reference (PNB) and debt collection | G-010 | accounting, finance, platform | (to be created) | Proposed |
 | [P-003](projects/P-003-debt-visibility-by-role.md) | Who sees whose debts, by role | G-003 | access, legal-gdpr | (to be created) | Proposed |
 | [P-004](projects/P-004-approval-thresholds.md) | Configurable approval thresholds for expenses | G-009 | access, platform | (to be created) | Proposed |
+| [P-005](projects/P-005-whatsapp-mvp-communication.md) | WhatsApp MVP communication, noise-free 3-layer model | G-001 | communication, access, legal-gdpr | (to be created) | Proposed |

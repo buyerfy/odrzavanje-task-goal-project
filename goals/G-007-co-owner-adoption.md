@@ -3,7 +3,7 @@
 - **Status:** Proposed
 - **Owner:** the owners (Buyerfy and Krunoslav Hrnjak)
 - **Deadline:** none
-- **Updated:** 2026-11-21
+- **Updated:** 2026-12-26
 
 ## Outcome
 Most co-owners of a building take part, **including those who use no application and some who have no e-mail address**,
@@ -12,8 +12,10 @@ because they can reach the platform in the way they already use: a phone call
 level is **free for co-owners**. The platform spreads **from neighbour to neighbour**, and the pressure of co-owners who
 already use it brings the representative and the manager to use it too, instead of the platform being sold to them.
 
-The platform is built around what people already do (the chat between neighbours: lost keys, a cat to give away), and
-does not impose task management on them.
+The platform is built around what people already do (lost keys, a car's lights left on, a blocked garage exit) and
+does not impose task management on them. On WhatsApp those neighbour requests go **1-on-1 to the building's bot**, which
+sends one alert and connects only the people concerned
+([`P-005`](../projects/P-005-whatsapp-mvp-communication.md), [`G-001`](G-001-building-knowledge-base-and-ai-chat.md)).
 
 *From the owners' notes of 21 November 2026, to be confirmed:* the existing solutions are used by about 20% of
 co-owners, and sell to managers and representatives, who often do not want transparency.

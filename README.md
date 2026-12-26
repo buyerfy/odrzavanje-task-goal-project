@@ -52,7 +52,7 @@ the list here, and nothing else depends on it.
 | Area | What it covers |
 |---|---|
 | `knowledge-base` | the building's documents, the knowledge base and the data from them |
-| `communication` | the AI chat on WhatsApp groups, e-mail, Viber and later voice |
+| `communication` | the AI chat on WhatsApp (1-on-1 with the building bot), e-mail, Viber and later voice |
 | `finance` | offers, works done, invoices with their line items, the financial data |
 | `accounting` | the simple accounting on top: the building's books and each co-owner's balance |
 | `access` | who sees what: co-owners, manager, representative, council members |

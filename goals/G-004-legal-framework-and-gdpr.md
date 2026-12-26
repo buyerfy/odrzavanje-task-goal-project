@@ -3,7 +3,7 @@
 - **Status:** Proposed
 - **Owner:** the owners (Buyerfy and Krunoslav Hrnjak)
 - **Deadline:** none
-- **Updated:** 2026-11-21
+- **Updated:** 2026-12-26
 
 ## Outcome
 Before a real building's data goes in, the owners know **who is responsible for what** in law, and the platform does only
@@ -44,11 +44,14 @@ protection officer if one is needed, **before** a real building is loaded:
    controller of a building's data, or the processor for the co-owners as a body, the manager or the representative? The
    contracts follow from the answer, and so does who may be the company's own staff in the data.
 2. **On what basis is each kind of data processed?** Co-owners' data for managing the building, a person's standing,
-   messages in a WhatsApp group, a voice recording, and data of a person who has left.
+   messages in a 1-on-1 WhatsApp chat with the building bot, a licence plate or entrance kept so a neighbour-assistance
+   alert can be targeted, a voice recording, and data of a person who has left.
 3. **What may a co-owner see of another co-owner?** Arrears of a named person are the sharpest case (see G-003).
 4. **The chat on WhatsApp, Viber and e-mail, and later voice:** that the person is told they are talking to an AI, what
-   is kept of a conversation and for how long, what happens when a group member does not agree, and what the channel's
-   own provider holds, including any transfer outside the EU.
+   is kept of a conversation and for how long, what happens when the bot listens to an existing WhatsApp group and a
+   member does not agree, what is shared when the bot connects two co-owners after a Layer 2 reply, and what the
+   channel's own provider holds, including any transfer outside the EU
+   ([`P-005`](../projects/P-005-whatsapp-mvp-communication.md), T-023).
 5. **Retention:** the terms for accounting documents, contracts and minutes, which are set by law, against the terms for
    conversations and uploads, which the owners set. What is erased when a flat is sold.
 6. **Does a data protection impact assessment have to be done** before launch, and who signs it.
