@@ -3,7 +3,7 @@
 - **Status:** Proposed
 - **Owner:** the owners (Buyerfy and Krunoslav Hrnjak)
 - **Deadline:** none
-- **Updated:** 2026-12-22
+- **Updated:** 2026-12-26
 
 ## Outcome
 The building's **collection** works: the representative sees the **turnover per account**, the **structure of debtors**,
@@ -41,4 +41,4 @@ that decides whether a building can run, so it has its own goal. Who sees whose 
 
 No person, account, payment or amount is written in this repository.
 
-**Who sees a named person's arrears, 18 December 2026:** the representative and the manager see all debts, the obligor their own (specification v1.1; [`P-003`](../projects/P-003-debt-visibility-by-role.md)). Council members and other co-owners are still open. The decision record will be linked here.
+**Who sees arrears, 26 December 2026:** the owner decided that debts are visible to everyone in the building, as is the current practice ([`P-003`](../projects/P-003-debt-visibility-by-role.md)), which replaces the narrower rule of specification v1.1. The decision record will be linked here.
