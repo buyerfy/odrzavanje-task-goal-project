@@ -3,7 +3,7 @@
 - **Status:** Active
 - **Project:** P-005 · WhatsApp MVP communication, noise-free 3-layer model
 - **Area:** communication
-- **Link:** none yet
+- **Link:** https://github.com/buyerfy/odrzavanje-task-goal-project/pull/12
 - **Updated:** 2026-12-26
 
 ## What
