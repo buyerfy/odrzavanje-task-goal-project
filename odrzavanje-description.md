@@ -45,8 +45,10 @@ a simple accounting that a co-owner's representative can follow, and that each p
 
 - Every document about a building goes in: decisions, minutes, notices, contracts, plans, correspondence.
 - The documents fill a **knowledge base** (the raw files and what is read from them).
-- An **AI chat** answers from that knowledge base. It serves the building's **WhatsApp groups** and single people
-  through **WhatsApp, e-mail, Viber** and, later, a **voice AI**.
+- An **AI chat** answers from that knowledge base. It serves single people through **WhatsApp, e-mail, Viber** and,
+  later, a **voice AI**. On WhatsApp the agreed MVP is 1-on-1 with the building's bot
+  ([`P-005`](projects/P-005-whatsapp-mvp-communication.md)); where a building already has an open group, the bot may
+  listen and forward only relevant notifications privately.
 - Everything that reaches the manager, the representative and the council members is visible to the co-owners as the
   owners decide.
 
@@ -95,12 +97,12 @@ representative choosing to buy.
 | Collections and debtor tracking: turnover per account, who owes, reminders; shows exactly what was paid | [`G-010`](goals/G-010-collections-and-debtors.md) |
 | Voting and electronic signature for decisions | [`G-009`](goals/G-009-voting-and-signatures.md) |
 | AI voice assistant: a co-owner phones, speaks Croatian, reports a fault or asks about a debt; the AI writes and sends a letter in their name to the representative | [`G-006`](goals/G-006-voice-ai.md) |
-| A building's own SIM with WhatsApp and Viber, joined by QR code; one-to-one and group | [`G-001`](goals/G-001-building-knowledge-base-and-ai-chat.md), [`G-007`](goals/G-007-co-owner-adoption.md) |
+| A building's own SIM with WhatsApp and Viber, joined by QR code; WhatsApp MVP is 1-on-1 with the building bot, noise-free 3-layer model | [`G-001`](goals/G-001-building-knowledge-base-and-ai-chat.md), [`P-005`](projects/P-005-whatsapp-mvp-communication.md), [`G-007`](goals/G-007-co-owner-adoption.md) |
 | A context-aware AI chat about the whole building, including Croatian law and court decisions | [`G-001`](goals/G-001-building-knowledge-base-and-ai-chat.md) |
 | Import of a building by AI from the cadastre's PDFs, drafting the register for the representative | [`G-005`](goals/G-005-document-intake.md) |
 | Fault reporting that connects at once to available tradespeople | [`G-008`](goals/G-008-maintenance-marketplace.md) |
 | Marketplace of tradespeople, jobs grouped by neighbourhood | [`G-008`](goals/G-008-maintenance-marketplace.md) |
-| Chat between co-owners (lost keys, a cat to give away): the software listens to what people already do in WhatsApp groups and does not impose task management | [`G-007`](goals/G-007-co-owner-adoption.md) |
+| Neighbour assistance (lost keys, car lights left on, blocked garage exit): a co-owner messages the bot; the bot sends one alert and connects only the people concerned, with no task-management workflow | [`P-005`](projects/P-005-whatsapp-mvp-communication.md), [`G-007`](goals/G-007-co-owner-adoption.md) |
 | Notice board, physical and digital: e-ink screens in lifts updated over Wi-Fi, or a TV above the lift showing a web page; income from selling the device | [`G-011`](goals/G-011-notice-board.md) |
 
 ### Where the notes and this repository disagree
